@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1c1812" />
+    <title>Contato · Bell Sttar Hotéis</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2L19.5 12.5L30 16L19.5 19.5L16 30L12.5 19.5L2 16L12.5 12.5z' fill='%23B8895A'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { theme: { extend: { colors: { cream: "#f6efe5", ivory: "#fbf8f3", copper: "#b8895a", "copper-dark": "#8b6435", "copper-soft": "#d8b894", ink: "#1c1812", "ink-soft": "#4a3f33", "ink-mute": "#7a6e60", stone: "#e8dccb" }, fontFamily: { display: ['"Fraunces"', "serif"], body: ['"Inter"', "sans-serif"] } } } };
+    </script>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="font-body" data-page="contato">
+    <div data-mount-header></div>
+
+    <section class="page-hero">
+      <div class="inner">
+        <nav class="breadcrumb" data-reveal="up"><a href="index.html">Início</a><span>/</span><span style="color: var(--copper-soft);">Contato</span></nav>
+        <h1 data-split>Estamos <em>aqui</em>.</h1>
+        <p class="text-white/70 max-w-2xl mt-6 text-lg leading-relaxed" data-reveal="up">
+          Tire dúvidas, solicite reservas ou compartilhe sugestões. Nossa equipe responde em até 24 horas úteis.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="grid lg:grid-cols-12 gap-10">
+        <!-- Contact info -->
+        <aside class="lg:col-span-5 space-y-6">
+          <div class="rounded-[28px] p-7 bg-ivory border" style="border-color: var(--line);" data-reveal="up">
+            <span class="tag mb-3">Perimetral</span>
+            <h3 class="font-display text-2xl mb-3">Bell Sttar Perimetral</h3>
+            <p class="text-sm text-ink-soft leading-relaxed mb-4">Rod. RS 324 KM 06 · Rua José Posser Sobrinho, 846 — Marau, RS</p>
+            <ul class="text-sm space-y-2">
+              <li><a href="tel:+555433425728" class="text-ink hover:text-copper-dark">(54) 3342-5728</a></li>
+              <li><a href="tel:+555433429896" class="text-ink hover:text-copper-dark">(54) 3342-9896</a></li>
+            </ul>
+          </div>
+
+          <div class="rounded-[28px] p-7 bg-ivory border" style="border-color: var(--line);" data-reveal="up" data-delay="0.1">
+            <span class="tag mb-3">Centro</span>
+            <h3 class="font-display text-2xl mb-3">Bell Sttar Centro</h3>
+            <p class="text-sm text-ink-soft leading-relaxed mb-4">Centro de Marau, RS</p>
+            <ul class="text-sm space-y-2">
+              <li><a href="tel:+555433421113" class="text-ink hover:text-copper-dark">(54) 3342-1113</a></li>
+              <li><a href="tel:+5554999643112" class="text-ink hover:text-copper-dark">(54) 99964-3112</a></li>
+            </ul>
+          </div>
+
+          <div class="rounded-[28px] p-7 bg-ink text-ivory" data-reveal="up" data-delay="0.2">
+            <span class="tag mb-3" style="background: rgba(255, 255, 255, 0.08); color: var(--copper-soft);">Reservas</span>
+            <h3 class="font-display text-2xl mb-3">Central de reservas</h3>
+            <p class="text-sm leading-relaxed mb-4 text-white/65">Atendimento dedicado para grupos, eventos e estadias prolongadas.</p>
+            <ul class="text-sm space-y-2">
+              <li><a href="mailto:reservas@bellsttar.com.br">reservas@bellsttar.com.br</a></li>
+              <li><a href="https://wa.me/5554999643112" target="_blank" rel="noopener">WhatsApp · (54) 99964-3112</a></li>
+            </ul>
+          </div>
+        </aside>
+
+        <!-- Form -->
+        <div class="lg:col-span-7">
+          <form class="rounded-[28px] p-8 lg:p-10 border bg-paper" style="border-color: var(--line);"
+            onsubmit="event.preventDefault(); this.querySelector('button').textContent='Mensagem enviada!'; setTimeout(()=>{this.reset(); this.querySelector('button').textContent='Enviar mensagem';}, 2800);"
+            data-reveal="up">
+            <h3 class="font-display text-3xl mb-2">Fale conosco</h3>
+            <p class="text-sm text-ink-soft mb-8">Campos com * são obrigatórios.</p>
+
+            <div class="grid md:grid-cols-2 gap-5">
+              <label class="block">
+                <span class="text-xs uppercase tracking-widest text-ink-mute">Nome *</span>
+                <input required type="text" class="w-full mt-2 px-4 py-3 rounded-2xl border bg-cream/30 outline-none focus:border-copper transition" style="border-color: var(--line);" />
+              </label>
+              <label class="block">
+                <span class="text-xs uppercase tracking-widest text-ink-mute">E-mail *</span>
+                <input required type="email" class="w-full mt-2 px-4 py-3 rounded-2xl border bg-cream/30 outline-none focus:border-copper transition" style="border-color: var(--line);" />
+              </label>
+              <label class="block">
+                <span class="text-xs uppercase tracking-widest text-ink-mute">Telefone</span>
+                <input type="tel" class="w-full mt-2 px-4 py-3 rounded-2xl border bg-cream/30 outline-none focus:border-copper transition" style="border-color: var(--line);" />
+              </label>
+              <label class="block">
+                <span class="text-xs uppercase tracking-widest text-ink-mute">Assunto *</span>
+                <select required class="w-full mt-2 px-4 py-3 rounded-2xl border bg-cream/30 outline-none focus:border-copper transition" style="border-color: var(--line);">
+                  <option value="">Selecione...</option>
+                  <option>Reserva</option>
+                  <option>Eventos / grupos</option>
+                  <option>Tarifa corporativa</option>
+                  <option>Sugestão / elogio</option>
+                  <option>Outro</option>
+                </select>
+              </label>
+              <label class="block md:col-span-2">
+                <span class="text-xs uppercase tracking-widest text-ink-mute">Mensagem *</span>
+                <textarea required rows="5" class="w-full mt-2 px-4 py-3 rounded-2xl border bg-cream/30 outline-none focus:border-copper transition resize-none" style="border-color: var(--line);"></textarea>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary mt-8" data-magnetic>
+              <span>Enviar mensagem</span>
+              <span class="arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h8M7 3l4 4-4 4"/></svg></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div data-mount-footer></div>
+
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="js/partials.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+  </body>
+</html>

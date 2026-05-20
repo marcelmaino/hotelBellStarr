@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#1c1812" />
+    <title>Nossos Hotéis · Bell Sttar Marau</title>
+    <meta name="description" content="Conheça os dois endereços da rede Bell Sttar em Marau: Perimetral e Centro." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2L19.5 12.5L30 16L19.5 19.5L16 30L12.5 19.5L2 16L12.5 12.5z' fill='%23B8895A'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: { extend: { colors: { cream: "#f6efe5", ivory: "#fbf8f3", copper: "#b8895a", "copper-dark": "#8b6435", "copper-soft": "#d8b894", ink: "#1c1812", "ink-soft": "#4a3f33", "ink-mute": "#7a6e60", stone: "#e8dccb" }, fontFamily: { display: ['"Fraunces"', "Georgia", "serif"], body: ['"Inter"', "sans-serif"] } } }
+      };
+    </script>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="font-body" data-page="hoteis">
+    <div data-mount-header></div>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="inner">
+        <nav class="breadcrumb" data-reveal="up">
+          <a href="index.html">Início</a>
+          <span>/</span>
+          <span style="color: var(--copper-soft);">Hotéis</span>
+        </nav>
+        <h1 data-split>Duas casas, <em>uma família</em>.</h1>
+        <p class="text-white/70 max-w-2xl mt-6 text-lg leading-relaxed" data-reveal="up">
+          A rede Bell Sttar Conte Hotel atende Marau e região há mais de 30 anos com a mesma essência: hospitalidade
+          gaúcha em ambientes contemporâneos.
+        </p>
+      </div>
+    </section>
+
+    <!-- HOTEL PERIMETRAL -->
+    <section class="section" data-pin-showcase>
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-5 lg:order-2">
+          <span class="eyebrow" data-reveal="up">Hotel 01 · Perimetral</span>
+          <h2 class="section-title font-display mt-4 mb-6" data-split>
+            Bell Sttar <em>Perimetral</em>.
+          </h2>
+          <p class="text-ink-soft leading-relaxed text-lg mb-6" data-reveal="up">
+            Localizado próximo aos principais centros comerciais e industriais, o Perimetral é a casa preferida de
+            quem viaja a trabalho. 6 categorias de acomodação, do Standart à Suíte Master, todas com sacada e
+            piso porcelanato acetinado.
+          </p>
+          <ul class="grid grid-cols-2 gap-3 text-sm text-ink-soft mb-8" data-stagger>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-copper"></span>RS 324 KM 06</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-copper"></span>Rua J. Posser Sobr. 846</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-copper"></span>(54) 3342-5728</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-copper"></span>(54) 3342-9896</li>
+          </ul>
+          <a href="hotel-perimetral.html" class="btn btn-primary" data-magnetic data-reveal="up">
+            <span>Conhecer Perimetral</span>
+            <span class="arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h8M7 3l4 4-4 4"/></svg></span>
+          </a>
+        </div>
+
+        <div class="lg:col-span-7 lg:order-1 grid grid-cols-2 gap-3" data-parallax-wrap>
+          <div class="rounded-[28px] overflow-hidden aspect-[3/4] bg-stone" data-reveal="up">
+            <img data-parallax="6" class="w-full h-full object-cover" src="assets/fachadea.jpg" alt="Bell Sttar Perimetral" />
+          </div>
+          <div class="rounded-[28px] overflow-hidden aspect-[3/4] mt-12 bg-stone" data-reveal="up" data-delay="0.1">
+            <img data-parallax="-6" class="w-full h-full object-cover" src="assets/quarto-perimetral.jpg" alt="Suíte" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-fade max-w-6xl mx-auto"></div>
+
+    <!-- HOTEL CENTRO -->
+    <section class="section">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-5">
+          <span class="eyebrow" data-reveal="up">Hotel 02 · Centro</span>
+          <h2 class="section-title font-display mt-4 mb-6" data-split>
+            Bell Sttar <em>Centro</em>.
+          </h2>
+          <p class="text-ink-soft leading-relaxed text-lg mb-6" data-reveal="up">
+            Para quem prefere ficar pertinho de tudo, o Centro é a melhor escolha. A poucos passos da gastronomia
+            local, eventos e pontos turísticos, com a mesma estrutura e padrão de qualidade da rede Bell Sttar.
+          </p>
+          <ul class="grid grid-cols-2 gap-3 text-sm text-ink-soft mb-8" data-stagger>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-copper"></span>Centro de Marau</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-copper"></span>Pé na rua</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-copper"></span>(54) 3342-1113</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-copper"></span>(54) 99964-3112</li>
+          </ul>
+          <a href="hotel-centro.html" class="btn btn-primary" data-magnetic data-reveal="up">
+            <span>Conhecer Centro</span>
+            <span class="arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h8M7 3l4 4-4 4"/></svg></span>
+          </a>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-2 gap-3" data-parallax-wrap>
+          <div class="rounded-[28px] overflow-hidden aspect-[3/4] mt-12 bg-stone" data-reveal="up">
+            <img data-parallax="-6" class="w-full h-full object-cover" src="assets/centro.jpg" alt="Lobby Centro" />
+          </div>
+          <div class="rounded-[28px] overflow-hidden aspect-[3/4] bg-stone" data-reveal="up" data-delay="0.1">
+            <img data-parallax="6" class="w-full h-full object-cover" src="assets/quarto-centro.jpg" alt="Suíte Centro" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTORY / TIMELINE -->
+    <section class="section" style="background: var(--ivory); border-radius: 36px;">
+      <div class="text-center mb-16">
+        <span class="eyebrow" data-reveal="up">Nossa história</span>
+        <h2 class="section-title font-display mt-4 mx-auto" data-split>
+          Mais de <em>três décadas</em> recebendo bem.
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6" data-stagger>
+        <div class="rounded-[28px] bg-paper p-8 border" style="border-color: var(--line);">
+          <span class="font-display text-5xl text-copper-dark">1995</span>
+          <h4 class="font-display text-xl mt-4 mb-3">O começo</h4>
+          <p class="text-sm text-ink-soft leading-relaxed">A família Conte abre o primeiro endereço em Marau, com a missão de oferecer hospedagem familiar e acessível.</p>
+        </div>
+        <div class="rounded-[28px] bg-paper p-8 border" style="border-color: var(--line);">
+          <span class="font-display text-5xl text-copper-dark">2008</span>
+          <h4 class="font-display text-xl mt-4 mb-3">Expansão</h4>
+          <p class="text-sm text-ink-soft leading-relaxed">Inauguração do Bell Sttar Perimetral, voltado para o público corporativo do polo industrial.</p>
+        </div>
+        <div class="rounded-[28px] bg-paper p-8 border" style="border-color: var(--line);">
+          <span class="font-display text-5xl text-copper-dark">2026</span>
+          <h4 class="font-display text-xl mt-4 mb-3">Modernização</h4>
+          <p class="text-sm text-ink-soft leading-relaxed">Nova identidade, plataforma online renovada e amenities biodegradáveis em toda a rede.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="section">
+      <div class="grid md:grid-cols-4 gap-4 text-center" data-stagger>
+        <div class="stat"><span class="num"><span data-counter="30" data-decimals="0">0</span>+</span><span class="label">Anos de história</span></div>
+        <div class="stat"><span class="num"><span data-counter="6.4" data-decimals="1">0</span>K+</span><span class="label">Reservas</span></div>
+        <div class="stat"><span class="num"><span data-counter="98" data-decimals="0">0</span>%</span><span class="label">Voltariam</span></div>
+        <div class="stat"><span class="num"><span data-counter="12" data-decimals="0">0</span></span><span class="label">Categorias</span></div>
+      </div>
+    </section>
+
+    <div data-mount-footer></div>
+
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="js/partials.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+  </body>
+</html>
